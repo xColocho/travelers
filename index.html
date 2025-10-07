@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Colocho Travelers - Aventuras Tropicales</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navegación -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="logo.png" alt="Colocho Travelers Logo" class="logo">
+                <span class="brand-name">Colocho Travelers</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#inicio" class="nav-link">Inicio</a></li>
+                <li class="dropdown">
+                    <a href="#destinos" class="nav-link">Destinos <span class="dropdown-arrow">▼</span></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="#caribe">Islas del Caribe</a></li>
+                        <li><a href="#costa-rica">Costa Rica</a></li>
+                        <li><a href="#mexico">México</a></li>
+                        <li><a href="#colombia">Colombia</a></li>
+                    </ul>
+                </li>
+                <li><a href="#experiencias" class="nav-link">Experiencias</a></li>
+                <li><a href="#habitaciones" class="nav-link">Habitaciones</a></li>
+                <li><a href="#ofertas" class="nav-link">Ofertas</a></li>
+                <li><a href="#galeria" class="nav-link">Galería</a></li>
+                <li><a href="#contacto" class="nav-link">Contacto</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="btn-reservar">Reservar Ahora</button>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="hero-slider">
+            <div class="hero-slide active">
+                <div class="hero-content">
+                    <h1 class="hero-title">Descubre la Magia Tropical</h1>
+                    <p class="hero-subtitle">Vive experiencias únicas en los destinos más paradisíacos del mundo</p>
+                    <div class="hero-buttons">
+                        <button class="btn-primary">Explorar Destinos</button>
+                        <button class="btn-secondary">Reservar Ahora</button>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-slide">
+                <div class="hero-content">
+                    <h1 class="hero-title">Lujo y Aventura</h1>
+                    <p class="hero-subtitle">Resorts de clase mundial con experiencias inolvidables</p>
+                    <div class="hero-buttons">
+                        <button class="btn-primary">Ver Ofertas</button>
+                        <button class="btn-secondary">Conocer Más</button>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-slide">
+                <div class="hero-content">
+                    <h1 class="hero-title">Paraíso Personalizado</h1>
+                    <p class="hero-subtitle">Cada detalle diseñado para crear recuerdos eternos</p>
+                    <div class="hero-buttons">
+                        <button class="btn-primary">Personalizar Viaje</button>
+                        <button class="btn-secondary">Contactar Asesor</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-navigation">
+            <button class="hero-prev">‹</button>
+            <button class="hero-next">›</button>
+        </div>
+        <div class="hero-dots">
+            <span class="dot active" data-slide="0"></span>
+            <span class="dot" data-slide="1"></span>
+            <span class="dot" data-slide="2"></span>
+        </div>
+        <div class="hero-overlay"></div>
+    </section>
+
+    <!-- Sección Destinos -->
+    <section id="destinos" class="destinations">
+        <div class="container">
+            <h2 class="section-title">Nuestros Destinos Favoritos</h2>
+            <p class="section-subtitle">Descubre lugares únicos donde la aventura te espera</p>
+            
+            <div class="destinations-grid">
+                <div class="destination-card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Islas del Caribe">
+                        <div class="card-badge">Más Popular</div>
+                        <div class="card-overlay">
+                            <h3>Islas del Caribe</h3>
+                            <p>Aguas cristalinas y playas de arena blanca</p>
+                            <div class="card-features">
+                                <span>🏖️ 15+ Playas</span>
+                                <span>🌊 Buceo</span>
+                                <span>🍹 Vida Nocturna</span>
+                            </div>
+                            <div class="card-price">Desde $299/noche</div>
+                            <button class="btn-card">Explorar</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="destination-card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1519904981063-b0cf448d479e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Costa Rica">
+                        <div class="card-badge">Eco-Turismo</div>
+                        <div class="card-overlay">
+                            <h3>Costa Rica</h3>
+                            <p>Aventuras en la naturaleza más pura</p>
+                            <div class="card-features">
+                                <span>🌴 Selva Tropical</span>
+                                <span>🦋 Biodiversidad</span>
+                                <span>🏔️ Volcanes</span>
+                            </div>
+                            <div class="card-price">Desde $199/noche</div>
+                            <button class="btn-card">Explorar</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="destination-card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="México">
+                        <div class="card-badge">Cultura</div>
+                        <div class="card-overlay">
+                            <h3>México</h3>
+                            <p>Atardeceres inolvidables y brisa marina</p>
+                            <div class="card-features">
+                                <span>🏛️ Ruinas Mayas</span>
+                                <span>🌮 Gastronomía</span>
+                                <span>🎭 Cultura Viva</span>
+                            </div>
+                            <div class="card-price">Desde $179/noche</div>
+                            <button class="btn-card">Explorar</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="destination-card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Colombia">
+                        <div class="card-badge">Nuevo</div>
+                        <div class="card-overlay">
+                            <h3>Colombia</h3>
+                            <p>Diversidad cultural y natural única</p>
+                            <div class="card-features">
+                                <span>☕ Café Premium</span>
+                                <span>🎵 Música</span>
+                                <span>🏞️ Paisajes</span>
+                            </div>
+                            <div class="card-price">Desde $159/noche</div>
+                            <button class="btn-card">Explorar</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Ofertas Especiales -->
+    <section id="ofertas" class="offers">
+        <div class="container">
+            <h2 class="section-title">Ofertas Especiales</h2>
+            <p class="section-subtitle">Aprovecha nuestras promociones exclusivas</p>
+            
+            <div class="offers-grid">
+                <div class="offer-card featured">
+                    <div class="offer-image">
+                        <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Oferta Luna de Miel">
+                        <div class="offer-badge">-30%</div>
+                    </div>
+                    <div class="offer-content">
+                        <h3>Luna de Miel Tropical</h3>
+                        <p>7 días en paraíso con cena romántica incluida</p>
+                        <div class="offer-price">
+                            <span class="old-price">$2,999</span>
+                            <span class="new-price">$2,099</span>
+                        </div>
+                        <div class="offer-features">
+                            <span>✓ Desayuno incluido</span>
+                            <span>✓ Spa para dos</span>
+                            <span>✓ Cena romántica</span>
+                        </div>
+                        <button class="btn-primary">Reservar Ahora</button>
+                    </div>
+                </div>
+                
+                <div class="offer-card">
+                    <div class="offer-image">
+                        <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Oferta Familiar">
+                        <div class="offer-badge">-20%</div>
+                    </div>
+                    <div class="offer-content">
+                        <h3>Vacaciones Familiares</h3>
+                        <p>5 días de diversión para toda la familia</p>
+                        <div class="offer-price">
+                            <span class="old-price">$1,599</span>
+                            <span class="new-price">$1,279</span>
+                        </div>
+                        <div class="offer-features">
+                            <span>✓ Niños gratis</span>
+                            <span>✓ Actividades familiares</span>
+                            <span>✓ Piscina infantil</span>
+                        </div>
+                        <button class="btn-primary">Reservar Ahora</button>
+                    </div>
+                </div>
+                
+                <div class="offer-card">
+                    <div class="offer-image">
+                        <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Oferta Aventura">
+                        <div class="offer-badge">-25%</div>
+                    </div>
+                    <div class="offer-content">
+                        <h3>Paquete Aventura</h3>
+                        <p>3 días de deportes extremos y naturaleza</p>
+                        <div class="offer-price">
+                            <span class="old-price">$899</span>
+                            <span class="new-price">$674</span>
+                        </div>
+                        <div class="offer-features">
+                            <span>✓ Equipos incluidos</span>
+                            <span>✓ Guía experto</span>
+                            <span>✓ Seguro de viaje</span>
+                        </div>
+                        <button class="btn-primary">Reservar Ahora</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Experiencias -->
+    <section id="experiencias" class="experiences">
+        <div class="container">
+            <h2 class="section-title">Experiencias Únicas</h2>
+            <p class="section-subtitle">Cada momento es una nueva aventura</p>
+            
+            <div class="experiences-content">
+                <div class="experience-item">
+                    <div class="experience-icon">🏄‍♂️</div>
+                    <h3>Deportes Acuáticos</h3>
+                    <p>Surf, buceo, kayak y más actividades en aguas cristalinas</p>
+                    <ul class="experience-list">
+                        <li>Buceo en arrecifes de coral</li>
+                        <li>Surf en playas de clase mundial</li>
+                        <li>Kayak en manglares</li>
+                        <li>Snorkeling nocturno</li>
+                    </ul>
+                </div>
+                
+                <div class="experience-item">
+                    <div class="experience-icon">🌴</div>
+                    <h3>Ecoturismo</h3>
+                    <p>Explora la naturaleza tropical y su biodiversidad única</p>
+                    <ul class="experience-list">
+                        <li>Caminatas por la selva</li>
+                        <li>Observación de aves</li>
+                        <li>Tour de vida silvestre</li>
+                        <li>Canopy y tirolesas</li>
+                    </ul>
+                </div>
+                
+                <div class="experience-item">
+                    <div class="experience-icon">🍹</div>
+                    <h3>Gastronomía Local</h3>
+                    <p>Sabores auténticos y experiencias culinarias únicas</p>
+                    <ul class="experience-list">
+                        <li>Clases de cocina tradicional</li>
+                        <li>Degustación de vinos locales</li>
+                        <li>Mercados de comida callejera</li>
+                        <li>Cenas en la playa</li>
+                    </ul>
+                </div>
+                
+                <div class="experience-item">
+                    <div class="experience-icon">🌅</div>
+                    <h3>Atardeceres Mágicos</h3>
+                    <p>Momentos únicos en los lugares más hermosos del mundo</p>
+                    <ul class="experience-list">
+                        <li>Paseos en catamarán</li>
+                        <li>Cenas románticas al atardecer</li>
+                        <li>Fotografía profesional</li>
+                        <li>Meditación en la playa</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Testimonios -->
+    <section class="testimonials">
+        <div class="container">
+            <h2 class="section-title">Lo Que Dicen Nuestros Huéspedes</h2>
+            <p class="section-subtitle">Experiencias reales de viajeros satisfechos</p>
+            
+            <div class="testimonials-slider">
+                <div class="testimonial-card active">
+                    <div class="testimonial-content">
+                        <div class="stars">★★★★★</div>
+                        <p>"Una experiencia absolutamente increíble. El servicio fue excepcional y la ubicación es perfecta. Definitivamente regresaremos."</p>
+                        <div class="testimonial-author">
+                            <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80" alt="María González">
+                            <div class="author-info">
+                                <h4>María González</h4>
+                                <span>Luna de Miel - Islas del Caribe</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <div class="stars">★★★★★</div>
+                        <p>"El personal fue muy atento y las actividades para niños fueron perfectas. Nuestra familia tuvo unas vacaciones inolvidables."</p>
+                        <div class="testimonial-author">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80" alt="Carlos Rodríguez">
+                            <div class="author-info">
+                                <h4>Carlos Rodríguez</h4>
+                                <span>Vacaciones Familiares - Costa Rica</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <div class="stars">★★★★★</div>
+                        <p>"Las actividades de aventura fueron emocionantes y seguras. Los guías son expertos y muy profesionales. ¡Altamente recomendado!"</p>
+                        <div class="testimonial-author">
+                            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80" alt="Ana Martínez">
+                            <div class="author-info">
+                                <h4>Ana Martínez</h4>
+                                <span>Paquete Aventura - México</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="testimonial-dots">
+                <span class="dot active" data-testimonial="0"></span>
+                <span class="dot" data-testimonial="1"></span>
+                <span class="dot" data-testimonial="2"></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Habitaciones -->
+    <section id="habitaciones" class="rooms">
+        <div class="container">
+            <h2 class="section-title">Nuestras Habitaciones</h2>
+            <p class="section-subtitle">Comodidad y lujo en cada detalle</p>
+            
+            <div class="rooms-grid">
+                <div class="room-card">
+                    <div class="room-image">
+                        <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Suite Tropical">
+                        <div class="room-badge">Más Popular</div>
+                    </div>
+                    <div class="room-info">
+                        <h3>Suite Tropical</h3>
+                        <p>Vista al océano con terraza privada</p>
+                        <div class="room-features">
+                            <span>✓ Vista al mar</span>
+                            <span>✓ Terraza privada</span>
+                            <span>✓ Minibar</span>
+                            <span>✓ Jacuzzi</span>
+                        </div>
+                        <div class="room-details">
+                            <span>65 m²</span>
+                            <span>2 personas</span>
+                            <span>1 cama king</span>
+                        </div>
+                        <div class="room-price">Desde $299/noche</div>
+                        <button class="btn-primary">Reservar</button>
+                    </div>
+                </div>
+                
+                <div class="room-card">
+                    <div class="room-image">
+                        <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Habitación Deluxe">
+                        <div class="room-badge">Económica</div>
+                    </div>
+                    <div class="room-info">
+                        <h3>Habitación Deluxe</h3>
+                        <p>Comodidad y elegancia en cada detalle</p>
+                        <div class="room-features">
+                            <span>✓ Aire acondicionado</span>
+                            <span>✓ WiFi gratuito</span>
+                            <span>✓ Servicio a la habitación</span>
+                            <span>✓ Balcón</span>
+                        </div>
+                        <div class="room-details">
+                            <span>45 m²</span>
+                            <span>2 personas</span>
+                            <span>2 camas queen</span>
+                        </div>
+                        <div class="room-price">Desde $199/noche</div>
+                        <button class="btn-primary">Reservar</button>
+                    </div>
+                </div>
+                
+                <div class="room-card">
+                    <div class="room-image">
+                        <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Villa Privada">
+                        <div class="room-badge">Premium</div>
+                    </div>
+                    <div class="room-info">
+                        <h3>Villa Privada</h3>
+                        <p>Máxima privacidad y lujo tropical</p>
+                        <div class="room-features">
+                            <span>✓ Piscina privada</span>
+                            <span>✓ Cocina completa</span>
+                            <span>✓ Concierge 24/7</span>
+                            <span>✓ Terraza panorámica</span>
+                        </div>
+                        <div class="room-details">
+                            <span>120 m²</span>
+                            <span>6 personas</span>
+                            <span>3 dormitorios</span>
+                        </div>
+                        <div class="room-price">Desde $599/noche</div>
+                        <button class="btn-primary">Reservar</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Galería -->
+    <section id="galeria" class="gallery">
+        <div class="container">
+            <h2 class="section-title">Galería de Fotos</h2>
+            <p class="section-subtitle">Momentos capturados en nuestros destinos</p>
+            
+            <div class="gallery-filters">
+                <button class="filter-btn active" data-filter="all">Todas</button>
+                <button class="filter-btn" data-filter="playas">Playas</button>
+                <button class="filter-btn" data-filter="habitaciones">Habitaciones</button>
+                <button class="filter-btn" data-filter="actividades">Actividades</button>
+                <button class="filter-btn" data-filter="gastronomia">Gastronomía</button>
+            </div>
+            
+            <div class="gallery-grid">
+                <div class="gallery-item" data-category="playas">
+                    <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Playa Tropical">
+                    <div class="gallery-overlay">
+                        <h4>Playa Paradisíaca</h4>
+                        <p>Islas del Caribe</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="habitaciones">
+                    <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Suite de Lujo">
+                    <div class="gallery-overlay">
+                        <h4>Suite de Lujo</h4>
+                        <p>Vista al Océano</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="actividades">
+                    <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Buceo">
+                    <div class="gallery-overlay">
+                        <h4>Buceo en Arrecife</h4>
+                        <p>Aventura Submarina</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="gastronomia">
+                    <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Cena Romántica">
+                    <div class="gallery-overlay">
+                        <h4>Cena Romántica</h4>
+                        <p>Al Atardecer</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="playas">
+                    <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Atardecer">
+                    <div class="gallery-overlay">
+                        <h4>Atardecer Mágico</h4>
+                        <p>Costa Rica</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="actividades">
+                    <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Kayak">
+                    <div class="gallery-overlay">
+                        <h4>Kayak en Manglares</h4>
+                        <p>Naturaleza Pura</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Contacto -->
+    <section id="contacto" class="contact">
+        <div class="container">
+            <h2 class="section-title">Contáctanos</h2>
+            <p class="section-subtitle">Estamos aquí para hacer realidad tu aventura</p>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <h3>📞 Teléfono</h3>
+                        <p>+1 (555) 123-4567</p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>✉️ Email</h3>
+                        <p>info@colochotravelers.com</p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>📍 Ubicación</h3>
+                        <p>Playa del Carmen, México</p>
+                    </div>
+                </div>
+                
+                <form class="contact-form">
+                    <input type="text" placeholder="Nombre completo" required>
+                    <input type="email" placeholder="Correo electrónico" required>
+                    <input type="tel" placeholder="Teléfono">
+                    <textarea placeholder="Mensaje" rows="5" required></textarea>
+                    <button type="submit" class="btn-primary">Enviar Mensaje</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <img src="logo.png" alt="Colocho Travelers Logo" class="logo">
+                        <span class="brand-name">Colocho Travelers</span>
+                    </div>
+                    <p>Creando experiencias inolvidables en los destinos más hermosos del mundo.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Enlaces Rápidos</h4>
+                    <ul>
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#destinos">Destinos</a></li>
+                        <li><a href="#experiencias">Experiencias</a></li>
+                        <li><a href="#habitaciones">Habitaciones</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contacto</h4>
+                    <p>📞 +1 (555) 123-4567</p>
+                    <p>✉️ info@colochotravelers.com</p>
+                    <p>📍 Playa del Carmen, México</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Síguenos</h4>
+                    <div class="social-links">
+                        <a href="#">Facebook</a>
+                        <a href="#">Instagram</a>
+                        <a href="#">Twitter</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Colocho Travelers. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
